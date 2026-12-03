@@ -237,7 +237,7 @@ function initMobileMenu() {
   });
 }
 
-/* --- 8. Contact form: direct email submission --- */
+/* --- 8. Contact form: FormSubmit AJAX (JSON payload) --- */
 function initContactForm() {
   const form = document.getElementById('contact-form');
   const status = document.getElementById('form-status');
@@ -252,34 +252,57 @@ function initContactForm() {
     }
 
     const submitButton = form.querySelector('button[type="submit"]');
+    if (!submitButton) return;
+
+    const originalButtonContent = submitButton.innerHTML;
     submitButton.disabled = true;
     submitButton.textContent = 'Sending...';
     status.textContent = '';
     status.className = 'form-status';
 
     try {
-      const response = await fetch('https://formsubmit.co/ajax/nivedrajeeshvp@gmail.com', {
+      const payload = Object.fromEntries(new FormData(form).entries());
+      payload._url = window.location.href;
+
+      const ajaxEndpoint = form.action.replace(
+        /^https:\/\/formsubmit\.co\//,
+        'https://formsubmit.co/ajax/'
+      );
+
+      const response = await fetch(ajaxEndpoint, {
         method: 'POST',
         headers: {
+          'Content-Type': 'application/json',
           'Accept': 'application/json',
         },
-        body: new FormData(form),
+        body: JSON.stringify(payload),
       });
 
-      if (!response.ok) throw new Error('Submission failed');
+      const responseText = await response.text();
+      let result = {};
+      try {
+        result = responseText ? JSON.parse(responseText) : {};
+      } catch {
+        throw new Error('The form service returned an unreadable response.');
+      }
 
-      const result = await response.json();
-      if (!result.success) throw new Error('Submission failed');
+      const accepted = result.success === true || result.success === 'true';
+      if (!response.ok || !accepted) {
+        throw new Error(result.message || 'The form service did not accept the message.');
+      }
 
       form.reset();
-      status.textContent = 'Message sent successfully. Thank you!';
+      status.textContent =
+        'Your message was accepted by the form service. If this is your first submission, check nivedrajeeshvp@gmail.com (including Spam) for FormSubmit’s activation email. Messages are forwarded after you activate the form.';
       status.className = 'form-status success';
     } catch (error) {
-      status.textContent = 'Could not send automatically. Please use the email link or try again.';
+      console.error('Portfolio contact form error:', error);
+      status.textContent =
+        'We could not confirm delivery. Please try again or email nivedrajeeshvp@gmail.com directly.';
       status.className = 'form-status error';
     } finally {
       submitButton.disabled = false;
-      submitButton.innerHTML = '<svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg> Send Message';
+      submitButton.innerHTML = originalButtonContent;
     }
   });
 }
