@@ -1,0 +1,19 @@
+{
+  "name": "nived-rajeesh-ece-portfolio",
+  "version": "2.0.0",
+  "description": "Nived Rajeesh V P \u2014 Electronics and Communication Engineering Portfolio",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "portfolio",
+    "ai-ml",
+    "robotics",
+    "iot",
+    "ros2",
+    "ece"
+  ],
+  "author": "Nived Rajeesh V P",
+  "license": "MIT"
+}

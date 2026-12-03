@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Nived Rajeesh V P | ECE Engineer · Embedded Systems · Robotics</title>
+  <meta
+    content="Nived Rajeesh V P — Electronics and Communication Engineering graduate focused on embedded systems, firmware development, robotics, computer vision and IoT."
+    name="description" />
+  <meta content="Nived Rajeesh V P | ECE Engineer · Embedded Systems · Robotics" property="og:title" />
+  <meta
+    content="Nived Rajeesh V P — Electronics and Communication Engineering graduate focused on embedded systems, firmware development, robotics, computer vision and IoT."
+    property="og:description" />
+  <meta content="#f9f7f4" name="theme-color" />
+  <link href="favicon.ico" rel="icon" sizes="any" />
+  <link href="favicon.svg" rel="icon" type="image/svg+xml" />
+  <link href="favicon.png" rel="icon" sizes="64x64" type="image/png" />
+  <link href="apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Inter:wght@400;500;600&amp;family=Space+Mono:wght@400;700&amp;display=swap"
+    rel="stylesheet" />
+  <!-- Lenis Smooth Inertia Scroll (ArtCraft getartcraft.com/apps stack) -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <link href="styles.css" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- Left Vertical Margin Telemetry Tape (ArtCraft HUD aesthetic) -->
+  <div aria-hidden="true" class="artcraft-left-tape">NIVED RAJEESH V P // ECE &amp; EMBEDDED SYSTEMS // v1.0</div>
+  <!-- ==========================================================================
+       ARTCRAFT VERTICAL SCROLL RULER & HUD RETICLE (getartcraft.com/apps)
+       ========================================================================== -->
+  <div aria-hidden="true" class="artcraft-hud" id="artcraft-scroll-hud">
+    <!-- Section Directory Navigation (Right Edge Sub-Nav) -->
+    <nav aria-label="Page section navigation" class="artcraft-nav-dir">
+      <div class="artcraft-dir-list" id="artcraft-dir-list">
+        <a class="dir-item active" data-target="home" href="#home">
+          <span class="dir-num">01</span>
+          <span class="dir-title">Home</span>
+        </a>
+        <a class="dir-item" data-target="about" href="#about">
+          <span class="dir-num">02</span>
+          <span class="dir-title">About</span>
+        </a>
+        <a class="dir-item" data-target="skills" href="#skills">
+          <span class="dir-num">03</span>
+          <span class="dir-title">Skills</span>
+        </a>
+        <a class="dir-item" data-target="projects" href="#projects">
+          <span class="dir-num">04</span>
+          <span class="dir-title">Projects</span>
+        </a>
+        <a class="dir-item" data-target="experience" href="#experience">
+          <span class="dir-num">05</span>
+          <span class="dir-title">Journey</span>
+        </a>
+        <a class="dir-item" data-target="research" href="#research">
+          <span class="dir-num">06</span>
+          <span class="dir-title">Research</span>
+        </a>
+        <a class="dir-item" data-target="contact" href="#contact">
+          <span class="dir-num">07</span>
+          <span class="dir-title">Contact</span>
+        </a>
+      </div>
+    </nav>
+    <!-- Precision Vertical Ruler Gauge with Sliding Tape & Rolling Scrubber Needle -->
+    <aside aria-orientation="vertical" class="artcraft-ruler" id="artcraft-ruler" role="scrollbar"
+      title="Click or drag to scrub position">
+      <!-- Ghost Line on hover -->
+      <div class="ruler-ghost" id="ruler-ghost"></div>
+      <!-- Sliding Ruler Track with tick marks (0-100) -->
+      <div class="ruler-track" id="ruler-track"></div>
+      <!-- Live Needle Reticle with Glowing Readout Box -->
+      <div class="ruler-needle" id="ruler-needle">
+        <span class="ruler-needle-line"></span>
+        <div class="ruler-needle-badge" id="ruler-needle-badge">
+          <span id="ruler-percent-val">00</span><span class="ruler-percent-sym">%</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" role="banner">
+    <div class="container nav-inner">
+      <a aria-label="Nived Rajeesh home" class="nav-logo" href="#home">
+        <span class="nav-logo-box">NR</span>
+        <span class="nav-logo-name">Nived Rajeesh</span>
+      </a>
+      <nav aria-label="Primary" class="nav-links">
+        <a class="nav-link active" href="#home"><span>Home</span></a>
+        <a class="nav-link" href="#about"><span>About</span></a>
+        <a class="nav-link" href="#skills"><span>Skills</span></a>
+        <a class="nav-link" href="#projects"><span>Projects</span></a>
+        <a class="nav-link" href="#experience"><span>Journey</span></a>
+        <a class="nav-link" href="#research"><span>Research</span></a>
+        <a class="nav-link" href="#contact"><span>Contact</span></a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-surface" download="Nived_Rajeesh_VP_Resume.pdf" href="resume.pdf">
+          <svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round"
+            stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 15V3"></path>
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <path d="m7 10 5 5 5-5"></path>
+          </svg>
+          Resume
+        </a>
+        <a class="btn btn-dark" href="#contact">Contact Me</a>
+      </div>
+      <button aria-expanded="false" aria-label="Open menu" class="mobile-menu-btn" id="mobile-menu-btn">
+        <svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-linecap="round"
+          stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 5h16"></path>
+          <path d="M4 12h16"></path>
+          <path d="M4 19h16"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+  <!-- Mobile Drawer -->
+  <div aria-label="Navigation menu" class="mobile-drawer" id="mobile-drawer" role="dialog">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Journey</a>
+    <a href="#research">Research</a>
+    <a href="#contact">Contact</a>
+    <a download="Nived_Rajeesh_VP_Resume.pdf" href="resume.pdf">Download Resume</a>
+  </div>
+  <main>
+    <!-- ============ HERO ============ -->
+    <section id="home">
+      <div class="container">
+        <div class="hero-grid">
+          <!-- Left -->
+          <div>
+            <!-- Mobile portrait -->
+            <div class="hero-portrait-mobile reveal">
+              <div class="portrait-mobile-wrap">
+                <div class="portrait-mobile-shadow"></div>
+                <div class="portrait-mobile-frame">
+                  <img alt="Nived Rajeesh V P" src="profile.jpeg" />
+                </div>
+              </div>
+            </div>
+            <div class="hero-badge reveal">
+              <span class="ping-dot"></span>
+              <span
+                style="font-family:'Space Mono',monospace;font-size:0.7rem;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;">Open
+                to Entry-Level Engineering Roles</span>
+            </div>
+            <h1 class="hero-h1 reveal">Nived Rajeesh<br /><span class="invert-word">V P</span></h1>
+            <p class="hero-role reveal">Electronics &amp; Communication Engineer</p>
+            <div class="hero-tags reveal">
+              <span class="hero-tag">Embedded Systems</span>
+              <span class="hero-tag">Robotics</span>
+              <span class="hero-tag">Computer Vision</span>
+              <span class="hero-tag">IoT</span>
+            </div>
+            <p class="hero-bio reveal">I build <strong>intelligent systems that connect hardware and software</strong> —
+              from an autonomous waste segregation robot with 90% detection accuracy to ESP32-based sensor monitoring
+              systems, embedded firmware and computer vision applications.</p>
+            <div class="hero-ctas reveal">
+              <a class="btn btn-dark btn-lg" href="#projects">
+                View Projects
+                <svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round"
+                  stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="16"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </a>
+              <a class="btn btn-lime btn-lg" download="Nived_Rajeesh_VP_Resume.pdf" href="resume.pdf">
+                <svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round"
+                  stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="16"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12 15V3"></path>
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <path d="m7 10 5 5 5-5"></path>
+                </svg>
+                Download Resume
+              </a>
+              <a class="btn btn-surface btn-lg" href="#contact">
+                <svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round"
+                  stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="16"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+                  <rect height="16" rx="2" width="20" x="2" y="4"></rect>
+                </svg>
+                Contact Me
+              </a>
+            </div>
+            <div class="hero-socials reveal">
+              <span class="hero-socials-label">Connect</span>
+              <div style="display:flex;align-items:center;gap:0.75rem;">
+                <a aria-label="LinkedIn" class="social-btn" href="https://www.linkedin.com/in/nivedrajeesh/"
+                  rel="noreferrer noopener" target="_blank">
+                  <svg aria-hidden="true" fill="currentColor" style="width:16px;height:16px;" viewbox="0 0 24 24">
+                    <path
+                      d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM7.119 20.452H3.554V9h3.565v11.452z">
+                    </path>
+                  </svg>
+                </a>
+                <a aria-label="GitHub" class="social-btn" href="https://github.com/nivedrajeeshvp"
+                  rel="noreferrer noopener" target="_blank">
+                  <svg aria-hidden="true" fill="currentColor" style="width:16px;height:16px;" viewbox="0 0 24 24">
+                    <path
+                      d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23a11.5 11.5 0 0 1 3-.405c1.02.005 2.045.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12">
+                    </path>
+                  </svg>
+                </a>
+                <a aria-label="Email" class="social-btn" href="mailto:nivedrajeeshvp@gmail.com">
+                  <svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round"
+                    stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="16"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+                    <rect height="16" rx="2" width="20" x="2" y="4"></rect>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- Right: Portrait + skill cards -->
+          <div aria-hidden="true" class="hero-visual">
+            <div class="hero-portrait">
+              <div class="hero-portrait-shadow"></div>
+              <div class="hero-portrait-frame">
+                <img alt="Nived Rajeesh V P" src="profile.jpeg" />
+              </div>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card-icon">
+                <svg fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                  stroke-width="2" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg">
+                  <rect height="10" rx="2" width="18" x="3" y="11"></rect>
+                  <circle cx="12" cy="5" r="2"></circle>
+                  <path d="M12 7v4"></path>
+                </svg>
+              </div>
+              <span class="skill-card-label">Embedded Systems</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card-icon coral">
+                <svg fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                  stroke-width="2" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12 18V5"></path>
+                  <path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4"></path>
+                  <path d="M17.598 6.5A3 3 0 1 0 12 5a3 3 0 1 0-5.598 1.5"></path>
+                </svg>
+              </div>
+              <span class="skill-card-label">Firmware Development</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card-icon blue">
+                <svg fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                  stroke-width="2" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M3 5V19A9 3 0 0 0 21 19V5"></path>
+                  <path d="M3 12A9 3 0 0 0 21 12"></path>
+                </svg>
+              </div>
+              <span class="skill-card-label">Robotics &amp; Automation</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card-icon teal">
+                <svg fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                  stroke-width="2" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M5 12.55a11 11 0 0 1 14.08 0"></path>
+                  <path d="M1.42 9a16 16 0 0 1 21.16 0"></path>
+                  <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
+                  <line x1="12" x2="12.01" y1="20" y2="20"></line>
+                </svg>
+              </div>
+              <span class="skill-card-label">IoT Monitoring</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card-icon">
+                <svg fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                  stroke-width="2" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                </svg>
+              </div>
+              <span class="skill-card-label">PCB Design</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card-icon coral">
+                <svg fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                  stroke-width="2" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z">
+                  </path>
+                  <path d="m9 12 2 2 4-4"></path>
+                </svg>
+              </div>
+              <span class="skill-card-label">Computer Vision</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ============ ABOUT ============ -->
+    <section id="about">
+      <div aria-hidden="true" class="sticky-hud-eyebrow">
+        <div class="container eyebrow-inner">
+          <p class="hud-eyebrow-text"><span class="hud-num">02</span> / Identity &amp; Background</p>
+          <p class="hud-eyebrow-sub">Government Engineering College Barton Hill · KTU</p>
+        </div>
+      </div>
+      <div class="container">
+        <div class="reveal">
+          <span class="section-label">About</span>
+          <h2 class="section-title">About Me</h2>
+          <div class="section-bar"></div>
+        </div>
+        <div class="about-grid" style="margin-top:3rem;">
+          <!-- Left: dark photo card with text -->
+          <div class="about-photo-card reveal" style="background:#111;min-height:420px;">
+            <div class="about-photo-overlay"></div>
+            <div class="about-photo-content">
+              <p>I'm <span class="about-text-highlight">Nived Rajeesh V P</span>, an Electronics and Communication
+                Engineering graduate from </p>
+              <p>Government Engineering College Barton Hill under APJ Abdul Kalam Technological University, Kerala.</p>
+              <p>My interests include <span class="about-text-highlight">embedded systems, firmware development,
+                  robotics and computer vision</span>, with hands-on project work involving ESP32, Raspberry Pi 5,
+                Arduino, sensor integration and hardware–software development.</p>
+              <p>I enjoy building practical systems — from <span class="about-text-highlight">autonomous robotics and
+                  waste segregation</span> to custom ESP32 monitoring hardware and web-based interfaces.</p>
+            </div>
+          </div>
+          <!-- Right: sidebar boxes -->
+          <div class="about-sidebar">
+            <div class="info-box reveal">
+              <div class="info-box-title">Focus Areas</div>
+              <div class="tags-row">
+                <span class="tag">Embedded Systems</span>
+                <span class="tag">Firmware Development</span>
+                <span class="tag">Microcontrollers</span>
+                <span class="tag">PCB Design</span>
+                <span class="tag">Computer Vision</span>
+                <span class="tag">Robotics</span>
+                <span class="tag">IoT &amp; Sensors</span>
+                <span class="tag">Hardware Integration</span>
+              </div>
+            </div>
+            <div class="info-box reveal">
+              <ul class="info-list">
+                <li class="info-list-item">
+                  <div class="info-icon">
+                    <svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round"
+                      stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="16"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+                      </path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="info-list-label">Location</p>
+                    <p class="info-list-value">Kannur, Kerala, India</p>
+                  </div>
+                </li>
+                <li class="info-list-item">
+                  <div class="info-icon">
+                    <svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round"
+                      stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="16"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                      <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="info-list-label">Education</p>
+                    <p class="info-list-value">B.Tech ECE · CGPA 7.74/10</p>
+                  </div>
+                </li>
+                <li class="info-list-item">
+                  <div class="info-icon">
+                    <svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round"
+                      stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="16"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                      <circle cx="9" cy="7" r="4"></circle>
+                      <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                      <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="info-list-label">Institution</p>
+                    <p class="info-list-value">Government Engineering College Barton Hill</p>
+                  </div>
+                </li>
+                <li class="info-list-item">
+                  <div class="info-icon">
+                    <svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round"
+                      stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="16"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <circle cx="12" cy="8" r="7"></circle>
+                      <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="info-list-label">Achievement</p>
+                    <p class="info-list-value">TrashBot · 90% detection accuracy</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ============ SKILLS ============ -->
+    <section id="skills">
+      <div aria-hidden="true" class="sticky-hud-eyebrow">
+        <div class="container eyebrow-inner">
+          <p class="hud-eyebrow-text"><span class="hud-num">03</span> / Technical Arsenal</p>
+          <p class="hud-eyebrow-sub">Embedded Systems, Firmware &amp; Electronics</p>
+        </div>
+      </div>
+      <div class="container">
+        <div class="reveal">
+          <span class="section-label">Toolbox</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <div class="section-bar"></div>
+        </div>
+        <div class="skills-grid" style="margin-top:3rem;">
+          <div class="skill-box reveal">
+            <h3>Programming Languages</h3>
+            <div class="tags-row"><span class="tag">C</span><span class="tag">C++</span><span
+                class="tag">Python</span><span class="tag">Embedded C</span><span class="tag">JavaScript</span></div>
+          </div>
+          <div class="skill-box reveal">
+            <h3>Embedded Systems</h3>
+            <div class="tags-row"><span class="tag">ESP32</span><span class="tag">Raspberry Pi 5</span><span
+                class="tag">Arduino</span><span class="tag">STM32</span><span class="tag">Embedded Linux</span></div>
+          </div>
+          <div class="skill-box reveal">
+            <h3>Microcontroller Peripherals</h3>
+            <div class="tags-row"><span class="tag">GPIO</span><span class="tag">Timers</span><span
+                class="tag">Interrupts</span><span class="tag">ADC</span><span class="tag">PWM</span><span
+                class="tag">Sensor Interfacing</span></div>
+          </div>
+          <div class="skill-box reveal">
+            <h3>Communication Protocols</h3>
+            <div class="tags-row"><span class="tag">UART</span><span class="tag">SPI</span><span
+                class="tag">I²C</span><span class="tag">HTTP / REST APIs</span><span class="tag">Wi-Fi</span></div>
+          </div>
+          <div class="skill-box reveal">
+            <h3>PCB Design &amp; Electronics</h3>
+            <div class="tags-row"><span class="tag">KiCad</span><span class="tag">Schematic Capture</span><span
+                class="tag">PCB Layout</span><span class="tag">Footprint Assignment</span><span class="tag">Circuit
+                Simulation</span></div>
+          </div>
+          <div class="skill-box reveal">
+            <h3>AI &amp; Computer Vision</h3>
+            <div class="tags-row"><span class="tag">YOLOv8</span><span class="tag">OpenCV</span><span class="tag">Object
+                Detection</span><span class="tag">Image Processing</span><span class="tag">Deep Learning</span></div>
+          </div>
+          <div class="skill-box reveal">
+            <h3>Web Development</h3>
+            <div class="tags-row"><span class="tag">Flask</span><span class="tag">React.js</span><span
+                class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span
+                class="tag">REST APIs</span></div>
+          </div>
+          <div class="skill-box reveal">
+            <h3>Tools &amp; Platforms</h3>
+            <div class="tags-row"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS
+                Code</span><span class="tag">Linux</span><span class="tag">PlatformIO</span><span
+                class="tag">Proteus</span><span class="tag">LTspice</span><span class="tag">Vercel</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects">
+      <div aria-hidden="true" class="sticky-hud-eyebrow">
+        <div class="container eyebrow-inner">
+          <p class="hud-eyebrow-text"><span class="hud-num">04</span> / Selected Repositories</p>
+          <p class="hud-eyebrow-sub">github.com/nivedrajeeshvp</p>
+        </div>
+      </div>
+      <div class="container">
+        <div class="reveal">
+          <span class="section-label">Selected Work</span>
+          <h2 class="section-title">Projects</h2>
+          <div class="section-bar"></div>
+          <p class="section-desc">Selected engineering projects in autonomous robotics, embedded sensing, custom ESP32
+            hardware and IoT monitoring.</p>
+        </div>
+        <div class="projects-grid" style="margin-top:3rem;">
+          <div class="reveal" style="height:100%;">
+            <article class="project-card">
+              <div class="project-img-wrap"><img alt="TrashBot smart waste segregation robot project" loading="lazy"
+                  src="assets/project-trashbot.svg" /></div>
+              <div class="project-num-row"><span class="project-num">01</span><span class="project-badge">Robotics |
+                  Computer Vision</span></div>
+              <h3>TrashBot: Smart Waste Segregation Robot</h3>
+              <p class="project-desc">An autonomous waste segregation robot built with Raspberry Pi 5, ESP32 and YOLOv8,
+                achieving 90% detection accuracy in classifying biodegradable and non-biodegradable waste. Integrates
+                ultrasonic sensing, autonomous navigation, robotic arm control and a Flask dashboard for live camera
+                streaming and monitoring.</p>
+              <div class="project-tags"><span class="project-tag">Python</span><span
+                  class="project-tag blue">YOLOv8</span><span class="project-tag blue">Raspberry Pi 5</span><span
+                  class="project-tag neutral">ESP32</span><span class="project-tag neutral">OpenCV</span><span
+                  class="project-tag neutral">Flask</span></div>
+              <div class="project-card-footer"><a class="btn btn-dark" href="https://github.com/nivedrajeeshvp/TrashBot"
+                  rel="noreferrer noopener" style="font-size:0.75rem;padding:0.4rem 0.875rem;" target="_blank">View
+                  Code</a><a aria-label="Open TrashBot: Smart Waste Segregation Robot" class="github-icon-btn"
+                  href="https://github.com/nivedrajeeshvp/TrashBot" rel="noreferrer noopener" target="_blank"><svg
+                    xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                    class="bi bi-box-arrow-up-right" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd"
+                      d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5" />
+                    <path fill-rule="evenodd"
+                      d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z" />
+                  </svg></a></div>
+            </article>
+          </div>
+          <div class="reveal" style="height:100%;">
+            <article class="project-card">
+              <div class="project-img-wrap"><img alt="Food spoilage detection embedded system project" loading="lazy"
+                  src="assets/project-food-spoilage.svg" /></div>
+              <div class="project-num-row"><span class="project-num">02</span><span class="project-badge">Embedded
+                  Systems | Sensors</span></div>
+              <h3>Food Spoilage Detection System</h3>
+              <p class="project-desc">An Arduino-based embedded system designed to detect spoilage across eight food
+                types using MQ gas sensors and pH sensor analysis. Implements threshold-based detection with LED and
+                buzzer alerts, plus LCD and keypad interfaces for continuous monitoring and user interaction.</p>
+              <div class="project-tags"><span class="project-tag">Arduino</span><span class="project-tag blue">Embedded
+                  C</span><span class="project-tag blue">MQ Gas Sensors</span><span class="project-tag neutral">pH
+                  Sensor</span><span class="project-tag neutral">LCD</span></div>
+              <div class="project-card-footer"><a class="btn btn-dark" href="https://github.com/nivedrajeeshvp"
+                  rel="noreferrer noopener" style="font-size:0.75rem;padding:0.4rem 0.875rem;" target="_blank">
+                  View Code</a><a aria-label="Open Food Spoilage Detection System" class="github-icon-btn"
+                  href="https://github.com/nivedrajeeshvp" rel="noreferrer noopener" target="_blank"><svg
+                    xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                    class="bi bi-box-arrow-up-right" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd"
+                      d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5" />
+                    <path fill-rule="evenodd"
+                      d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z" />
+                  </svg></a></div>
+            </article>
+          </div>
+          <div class="reveal" style="height:100%;">
+            <article class="project-card">
+              <div class="project-img-wrap"><img alt="Nexus Monitor ESP32 gas and environmental monitoring system"
+                  loading="lazy" src="assets/project-nexus-monitor.svg" /></div>
+              <div class="project-num-row"><span class="project-num">03</span><span class="project-badge">PCB Design |
+                  ESP32 | IoT</span></div>
+              <h3>Nexus Monitor</h3>
+              <p class="project-desc">An ESP32 gas and environmental monitoring system with a custom KiCad sensor PCB
+                integrating MQ-3, MQ-137 and MQ-138 gas sensors with an SHT31 temperature and humidity sensor. Firmware
+                acquires ADC and I²C sensor data and exposes it through a Wi-Fi access point and HTTP API to a
+                responsive web dashboard. Hardware integration and validation were pending in the resume.</p>
+              <div class="project-tags"><span class="project-tag">KiCad</span><span
+                  class="project-tag blue">ESP32</span><span class="project-tag blue">Embedded C/C++</span><span
+                  class="project-tag neutral">PlatformIO</span><span class="project-tag neutral">LittleFS</span><span
+                  class="project-tag neutral">HTML / CSS / JS</span></div>
+              <div class="project-card-footer"><a class="btn btn-dark"
+                  href="https://github.com/nivedrajeeshvp/esp32-monitor" rel="noreferrer noopener"
+                  style="font-size:0.75rem;padding:0.4rem 0.875rem;" target="_blank">View Code</a><a
+                  aria-label="Open Nexus Monitor" class="github-icon-btn"
+                  href="https://github.com/nivedrajeeshvp/esp32-monitor" rel="noreferrer noopener" target="_blank"><svg
+                    xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                    class="bi bi-box-arrow-up-right" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd"
+                      d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5" />
+                    <path fill-rule="evenodd"
+                      d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z" />
+                  </svg></a>
+              </div>
+            </article>
+          </div>
+        </div>
+        <!-- GitHub CTA -->
+        <div class="github-cta reveal">
+          <h3>Explore My Engineering Work</h3>
+          <p>Explore project repositories, firmware, implementation details and ongoing engineering experiments on
+            GitHub.</p>
+          <a class="btn btn-dark btn-lg" href="https://github.com/nivedrajeeshvp" rel="noreferrer noopener"
+            target="_blank">View GitHub Profile</a>
+        </div>
+      </div>
+    </section>
+    <!-- ============ JOURNEY / EXPERIENCE ============ -->
+    <section id="experience">
+      <div aria-hidden="true" class="sticky-hud-eyebrow">
+        <div class="container eyebrow-inner">
+          <p class="hud-eyebrow-text"><span class="hud-num">05</span> / Learning Journey</p>
+          <p class="hud-eyebrow-sub">2022 — 2026 Academic &amp; Leadership Milestones</p>
+        </div>
+      </div>
+      <div class="container">
+        <div class="reveal">
+          <span class="section-label">Journey</span>
+          <h2 class="section-title">Experience &amp; Timeline</h2>
+          <div class="section-bar"></div>
+        </div>
+        <div class="exp-list" style="margin-top:3rem;">
+          <div class="exp-card reveal">
+            <div class="exp-card-header">
+              <div>
+                <h3>Vice Chair, IEEE Robotics &amp; Automation Society (RAS)</h3>
+                <p class="exp-org">IEEE RAS · Government Engineering College Barton Hill</p>
+              </div><span class="exp-date past">Jan 2024 – Dec 2024</span>
+            </div>
+            <p class="exp-desc">Served as Vice Chair of the IEEE Robotics &amp; Automation Society student chapter,
+              coordinating technical activities and supporting robotics and engineering outreach.</p>
+            <ul class="exp-bullets">
+              <li class="exp-bullet">Coordinated ROS.h, PCB Design Workshop and Savoir Faire 3.0 technical events</li>
+              <li class="exp-bullet">Led STEM awareness sessions for around 50 school students</li>
+              <li class="exp-bullet">Collaborated with IEEE Kerala Section on inter-college technical programs and
+                workshops</li>
+            </ul>
+            <div class="exp-tags"><span class="tag">Leadership</span><span class="tag">Robotics</span><span
+                class="tag">Technical Events</span><span class="tag">STEM Outreach</span></div>
+          </div>
+          <div class="exp-card reveal">
+            <div class="exp-card-header">
+              <div>
+                <h3>Junior Committee Member, IEEE RAS</h3>
+                <p class="exp-org">IEEE Robotics &amp; Automation Society · GEC Barton Hill</p>
+              </div><span class="exp-date past">Jan 2023 – Dec 2023</span>
+            </div>
+            <p class="exp-desc">Supported the student chapter's technical workshops and hands-on activities in robotics,
+              embedded systems and PCB design.</p>
+            <ul class="exp-bullets">
+              <li class="exp-bullet">Supported hands-on sessions in PCB design, robotics basics and embedded systems
+              </li>
+              <li class="exp-bullet">Coordinated event logistics and participant engagement</li>
+              <li class="exp-bullet">Assisted in organizing technical workshops and engineering events</li>
+            </ul>
+            <div class="exp-tags"><span class="tag">IEEE</span><span class="tag">PCB Design</span><span
+                class="tag">Embedded Systems</span><span class="tag">Teamwork</span></div>
+          </div>
+          <div class="exp-card reveal">
+            <div class="exp-card-header">
+              <div>
+                <h3>Class Representative, B.Tech ECE</h3>
+                <p class="exp-org">Government Engineering College Barton Hill</p>
+              </div><span class="exp-date past">Sep 2023 – Jan 2024</span>
+            </div>
+            <p class="exp-desc">Represented a class of 75 students as the primary liaison between faculty and students.
+            </p>
+            <ul class="exp-bullets">
+              <li class="exp-bullet">Coordinated academic schedules, examinations and announcements</li>
+              <li class="exp-bullet">Communicated student concerns to faculty</li>
+              <li class="exp-bullet">Helped resolve academic and administrative issues</li>
+            </ul>
+            <div class="exp-tags"><span class="tag">Communication</span><span class="tag">Coordination</span><span
+                class="tag">Responsibility</span></div>
+          </div>
+          <div class="exp-card reveal">
+            <div class="exp-card-header">
+              <div>
+                <h3>B.Tech · Electronics &amp; Communication Engineering</h3>
+                <p class="exp-org">Government Engineering College Barton Hill · APJ Abdul Kalam Technological University
+                </p>
+              </div><span class="exp-date past">Oct 2022 – May 2026</span>
+            </div>
+            <p class="exp-desc">Completed a Bachelor of Technology in Electronics and Communication Engineering,
+              building foundations in electronics, communication systems, embedded development and engineering
+              problem-solving.</p>
+            <ul class="exp-bullets">
+              <li class="exp-bullet">CGPA: 7.74/10</li>
+              <li class="exp-bullet">Higher Secondary: 98.91% · SSLC: 95%</li>
+            </ul>
+            <div class="exp-tags"><span class="tag">ECE</span><span class="tag">Embedded Systems</span><span
+                class="tag">Electronics</span><span class="tag">KTU</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ============ RESEARCH ============ -->
+    <section id="research">
+      <div aria-hidden="true" class="sticky-hud-eyebrow">
+        <div class="container eyebrow-inner">
+          <p class="hud-eyebrow-text"><span class="hud-num">06</span> / Publications &amp; Research</p>
+          <p class="hud-eyebrow-sub">Embedded Systems · Engineering Development</p>
+        </div>
+      </div>
+      <div class="container">
+        <div class="reveal">
+          <span class="section-label">Certifications</span>
+          <h2 class="section-title">Certifications &amp; Training</h2>
+          <div class="section-bar"></div>
+        </div>
+        <div style="margin-top:3rem;">
+          <div class="research-card reveal">
+            <div style="flex:1;">
+              <div class="research-badge">Professional Development · 2023–2026</div>
+              <h3>Continuous Learning in Embedded Systems, AI &amp; Engineering</h3>
+              <p style="color:var(--muted);font-size:0.9375rem;line-height:1.65;max-width:40rem;margin-bottom:1.5rem;">
+              <ul style="color:var(--muted);font-size:0.9rem;line-height:1.8;padding-left:1.2rem;margin-bottom:1.5rem;">
+                <li>Mastering Microcontroller and Embedded Driver Development — Udemy, FastBit Embedded Brain Academy
+                  (Sept 2026, 28.5 hours)</li>
+                <li>AI Fundamentals: Foundations for Understanding AI — IBM SkillsBuild (Aug 2026)</li>
+                <li>Deloitte — Data Analytics Job Simulation, Forage (Aug 2026)</li>
+                <li>British Airways — Engineering Job Simulation, Forage (Aug 2026)</li>
+                <li>Workshop on Self Driving Electric Vehicles — Techmaghi in association with KSHITIJ, IIT Kharagpur
+                  (Jan 2023)</li>
+                <li>Artificial Intelligence with Python — Coincent in collaboration with IIT Roorkee (Apr 2023)</li>
+              </ul>
+              </p>
+              <div class="tags-row"><span class="tag">Embedded Drivers</span><span
+                  class="tag">Microcontrollers</span><span class="tag">AI Fundamentals</span><span class="tag">Data
+                  Analytics</span><span class="tag">Engineering</span><span class="tag">Python</span></div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:0.75rem;flex-shrink:0;">
+              <a class="btn btn-lime btn-lg" download="Nived_Rajeesh_VP_Resume.pdf" href="resume.pdf"
+                rel="noreferrer noopener" target="_blank">Download Resume</a>
+              <p style="font-family:'Space Mono',monospace;font-size:0.65rem;color:var(--muted);text-align:center;">
+                Credentials listed in resume</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ============ CONTACT ============ -->
+    <section id="contact">
+      <div aria-hidden="true" class="sticky-hud-eyebrow">
+        <div class="container eyebrow-inner">
+          <p class="hud-eyebrow-text"><span class="hud-num">07</span> / Direct Transmission</p>
+          <p class="hud-eyebrow-sub">Open to Entry-Level Engineering Opportunities</p>
+        </div>
+      </div>
+      <div class="container">
+        <div class="reveal">
+          <span class="section-label">Get In Touch</span>
+          <h2 class="section-title">Let's Build Something</h2>
+          <div class="section-bar"></div>
+          <p class="section-desc">I'm interested in entry-level opportunities and engineering projects in embedded
+            systems, firmware development, robotics, electronics and IoT.</p>
+        </div>
+        <div class="contact-grid" style="margin-top:3rem;">
+          <div class="reveal">
+            <p style="font-family:'Space Mono',monospace;font-size:0.75rem;color:var(--muted);margin-bottom:1rem;">
+              Kannur, Kerala, India</p>
+            <div class="contact-links">
+              <a class="contact-link" href="mailto:nivedrajeeshvp@gmail.com">
+                <div class="contact-link-icon">
+                  <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round"
+                    stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+                    <rect height="16" rx="2" width="20" x="2" y="4"></rect>
+                  </svg>
+                </div>
+                <div>
+                  <p class="contact-link-label">Email</p>
+                  <p class="contact-link-value">nivedrajeeshvp@gmail.com</p>
+                </div>
+              </a>
+              <a class="contact-link" href="https://www.linkedin.com/in/nivedrajeesh/" rel="noreferrer noopener"
+                target="_blank">
+                <div class="contact-link-icon">
+                  <svg aria-hidden="true" fill="currentColor" style="width:18px;height:18px;" viewbox="0 0 24 24">
+                    <path
+                      d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM7.119 20.452H3.554V9h3.565v11.452z">
+                    </path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="contact-link-label">LinkedIn</p>
+                  <p class="contact-link-value">linkedin.com/in/nivedrajeesh</p>
+                </div>
+              </a>
+              <a class="contact-link" href="https://github.com/nivedrajeeshvp" rel="noreferrer noopener"
+                target="_blank">
+                <div class="contact-link-icon">
+                  <svg aria-hidden="true" fill="currentColor" style="width:18px;height:18px;" viewbox="0 0 24 24">
+                    <path
+                      d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23a11.5 11.5 0 0 1 3-.405c1.02.005 2.045.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12">
+                    </path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="contact-link-label">GitHub</p>
+                  <p class="contact-link-value">github.com/nivedrajeeshvp</p>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="contact-form-box reveal">
+            <form id="contact-form" action="https://formsubmit.co/nivedrajeeshvp@gmail.com" method="POST">
+              <input type="hidden" name="_subject" value="New portfolio contact message" />
+              <input type="hidden" name="_template" value="table" />
+              <input type="hidden" name="_captcha" value="false" />
+              <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+              <div class="form-group">
+                <label class="form-label" for="name">Name</label>
+                <input autocomplete="name" class="form-input" id="name" name="name" placeholder="Your name"
+                  type="text" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="email">Email</label>
+                <input autocomplete="email" class="form-input" id="email" name="email" placeholder="you@example.com"
+                  type="email" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="message">Message</label>
+                <textarea class="form-input" id="message" name="message"
+                  placeholder="Tell me about the project or opportunity..." rows="5" required></textarea>
+              </div>
+              <button class="btn btn-dark btn-lg" style="width:100%;justify-content:center;" type="submit">
+                <svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round"
+                  stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="16"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z">
+                  </path>
+                  <path d="m21.854 2.147-10.94 10.939"></path>
+                </svg>
+                Send Message
+              </button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+              <p class="form-note">Your message is sent directly through the contact form.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-name">Nived Rajeesh V P<span class="dot">.</span> <span
+            style="font-family:'Space Mono',monospace;font-size:0.7rem;font-weight:400;text-transform:none;letter-spacing:0;color:rgba(255,255,255,0.5);">ECE
+            Engineer · AI/ML · Robotics</span></p>
+        <p class="footer-sub">Building intelligent systems that bridge hardware &amp; AI.</p>
+      </div>
+      <div class="footer-socials">
+        <a aria-label="LinkedIn" class="footer-social-btn" href="https://www.linkedin.com/in/nivedrajeesh/"
+          rel="noreferrer noopener" target="_blank">
+          <svg aria-hidden="true" fill="currentColor" style="width:16px;height:16px;" viewbox="0 0 24 24">
+            <path
+              d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM7.119 20.452H3.554V9h3.565v11.452z">
+            </path>
+          </svg>
+        </a>
+        <a aria-label="GitHub" class="footer-social-btn" href="https://github.com/nivedrajeeshvp"
+          rel="noreferrer noopener" target="_blank">
+          <svg aria-hidden="true" fill="currentColor" style="width:16px;height:16px;" viewbox="0 0 24 24">
+            <path
+              d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23a11.5 11.5 0 0 1 3-.405c1.02.005 2.045.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12">
+            </path>
+          </svg>
+        </a>
+        <a aria-label="Email" class="footer-social-btn" href="mailto:nivedrajeeshvp@gmail.com">
+          <svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round"
+            stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg">
+            <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+            <rect height="16" rx="2" width="20" x="2" y="4"></rect>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+  <script defer="" src="script.js"></script>
+</body>
+
+</html>
